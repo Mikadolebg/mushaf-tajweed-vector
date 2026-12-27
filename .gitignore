@@ -1,5 +1,5 @@
-# This repository holds the method, not the book. The pages, the files they
-# come from and the pieces of drawing taken from them stay on the computer.
+# The repository holds the method. The finished PDF is too large for Git and is
+# in the releases; the files it comes from stay on the computer.
 *.pdf
 /source-authentique/
 /reconstruction/polices-v1/

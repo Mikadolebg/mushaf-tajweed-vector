@@ -9,7 +9,9 @@ I had a 1.2 GB PDF of the Tajweed Quran of Dar Al-Maarifah, Damascus. It had
 been enlarged by an AI: heavy, slow, and its letters were only guessed. I
 wanted the same pages light, sharp at any size, and exact.
 
-What came out is one 137 MB PDF, drawn from the publisher's own pixels:
+What came out is one 137 MB PDF, drawn from the publisher's own pixels.
+
+**[Download the PDF](https://github.com/Mikadolebg/mushaf-tajweed-vector/releases/latest/download/Mushaf-Tajwid-vectoriel.pdf)**
 
 - 604 pages in outlines, with the publisher's colours
 - Rendered the way the publisher rendered them, 96.8 % of the text's pixels are
@@ -44,9 +46,13 @@ perfect.
 
 ## What is here, and what is not
 
-This repository holds the method: the code, the measurements, the decisions
-taken by eye. The book itself is not in it, nor the files it was made from,
-nor any piece of its drawing. The pages belong to their publisher.
+The finished PDF is in the
+[releases](https://github.com/Mikadolebg/mushaf-tajweed-vector/releases). The
+repository holds the method: the code, the measurements, the decisions taken by
+eye. The files the book was made from are not here.
+
+The pages and their colours are the work of Dar Al-Maarifah. The redrawing is
+mine.
 
 ```
 docs/method.md      the method, from the first attempt to the last check
@@ -61,7 +67,7 @@ is the workshop's own manual.
 
 [GPLNC-1.0](LICENSE): the GPL-3.0 plus the
 [No-Claude Clause](https://github.com/CodeOfMe/GPLNC). It covers the code and
-the writing, not the pages shown here, which belong to Dar Al-Maarifah.
+the writing, not the pages, in the PDF or shown here.
 
 ## Credits
 
