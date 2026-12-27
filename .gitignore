@@ -1,0 +1,35 @@
+# This repository holds the method, not the book. The pages, the files they
+# come from and the pieces of drawing taken from them stay on the computer.
+*.pdf
+/source-authentique/
+/reconstruction/polices-v1/
+/reconstruction/texte-source/
+/reconstruction/modeles/*
+!/reconstruction/modeles/scripts_prototype/
+
+# Measurements and decisions, which are not drawings: they are kept.
+!/reconstruction/modeles/comparaison.html
+!/reconstruction/modeles/examens.json
+!/reconstruction/modeles/genres.json
+!/reconstruction/modeles/genres_glyphes.json
+!/reconstruction/modeles/index_original.json
+!/reconstruction/modeles/medaillons.json
+!/reconstruction/modeles/recalages.json
+!/reconstruction/modeles/retouches.json
+!/reconstruction/modeles/separations.json
+!/reconstruction/modeles/signets.json
+
+# Results that are kept to go faster, or made again
+/reconstruction/cache-*/
+/reconstruction/sortie/
+/reconstruction/comparaison/
+
+# Compiled code and the Python environment
+/reconstruction/.venv/
+target/
+*.dll
+*.exp
+*.lib
+__pycache__/
+*.nbc
+*.nbi
