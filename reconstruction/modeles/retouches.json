@@ -1,0 +1,3888 @@
+{
+ "42": [
+  {
+   "tache": [
+    1354,
+    1108,
+    1355,
+    1109
+   ],
+   "ton": [
+    53,
+    167,
+    230
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1109,
+    1355,
+    1110
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1110,
+    1355,
+    1111
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1111,
+    1355,
+    1112
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1112,
+    1355,
+    1113
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1113,
+    1355,
+    1114
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1114,
+    1355,
+    1115
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1115,
+    1355,
+    1116
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1116,
+    1355,
+    1117
+   ],
+   "ton": [
+    0,
+    160,
+    228
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1354,
+    1117,
+    1355,
+    1118
+   ],
+   "ton": [
+    131,
+    193,
+    237
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "174": [
+  {
+   "tache": [
+    1029,
+    1257,
+    1032,
+    1258
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "180": [
+  {
+   "tache": [
+    555,
+    2439,
+    559,
+    2442
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "251": [
+  {
+   "tache": [
+    118,
+    1984,
+    122,
+    1988
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "258": [
+  {
+   "tache": [
+    1277,
+    489,
+    1278,
+    490
+   ],
+   "ton": [
+    245,
+    175,
+    134
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    490,
+    1278,
+    491
+   ],
+   "ton": [
+    240,
+    125,
+    1
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    491,
+    1278,
+    492
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    492,
+    1278,
+    493
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    493,
+    1278,
+    494
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    494,
+    1278,
+    495
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    495,
+    1278,
+    496
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    496,
+    1278,
+    497
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    497,
+    1278,
+    498
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    498,
+    1278,
+    499
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    499,
+    1278,
+    500
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1277,
+    500,
+    1278,
+    501
+   ],
+   "ton": [
+    245,
+    174,
+    133
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "267": [
+  {
+   "tache": [
+    366,
+    1093,
+    367,
+    1094
+   ],
+   "ton": [
+    137,
+    167,
+    189
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1094,
+    367,
+    1095
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1095,
+    367,
+    1096
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    367,
+    1095,
+    368,
+    1096
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1096,
+    367,
+    1097
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    367,
+    1096,
+    368,
+    1097
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1097,
+    367,
+    1098
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    367,
+    1097,
+    368,
+    1098
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1098,
+    367,
+    1099
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    367,
+    1098,
+    368,
+    1099
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1099,
+    367,
+    1100
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    367,
+    1099,
+    368,
+    1100
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1100,
+    367,
+    1101
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    367,
+    1100,
+    368,
+    1101
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    366,
+    1101,
+    367,
+    1102
+   ],
+   "ton": [
+    114,
+    152,
+    178
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "270": [
+  {
+   "tache": [
+    1026,
+    1700,
+    1027,
+    1701
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1027,
+    1700,
+    1028,
+    1701
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1700,
+    1029,
+    1701
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1026,
+    1701,
+    1027,
+    1702
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1027,
+    1701,
+    1028,
+    1702
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1701,
+    1029,
+    1702
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1026,
+    1702,
+    1027,
+    1703
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1027,
+    1702,
+    1028,
+    1703
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1702,
+    1029,
+    1703
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1026,
+    1703,
+    1027,
+    1704
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1027,
+    1703,
+    1028,
+    1704
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1703,
+    1029,
+    1704
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1026,
+    1704,
+    1027,
+    1705
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1027,
+    1704,
+    1028,
+    1705
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1704,
+    1029,
+    1705
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1026,
+    1705,
+    1027,
+    1706
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1705,
+    1029,
+    1706
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1026,
+    1706,
+    1027,
+    1707
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1706,
+    1029,
+    1707
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1028,
+    1707,
+    1029,
+    1708
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "271": [
+  {
+   "tache": [
+    1323,
+    2438,
+    1330,
+    2442
+   ],
+   "motif": "tiret parasite dans le medaillon 41"
+  }
+ ],
+ "275": [
+  {
+   "tache": [
+    260,
+    1836,
+    266,
+    1840
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "296": [
+  {
+   "tache": [
+    500,
+    2430,
+    504,
+    2433
+   ],
+   "motif": "point parasite dans le medaillon 27"
+  }
+ ],
+ "304": [
+  {
+   "tache": [
+    1559,
+    668,
+    1563,
+    672
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  },
+  {
+   "tache": [
+    1596,
+    1405,
+    1601,
+    1409
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  },
+  {
+   "tache": [
+    1546,
+    1405,
+    1550,
+    1409
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "308": [
+  {
+   "tache": [
+    502,
+    2414,
+    506,
+    2417
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "312": [
+  {
+   "tache": [
+    1078,
+    970,
+    1079,
+    972
+   ],
+   "ton": 0,
+   "motif": "accroc d'une rangee et demie dans le bord d'un jambage du titre de la sourate"
+  }
+ ],
+ "343": [
+  {
+   "tache": [
+    1246,
+    500,
+    1249,
+    504
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  },
+  {
+   "tache": [
+    119,
+    2453,
+    123,
+    2456
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "347": [
+  {
+   "tache": [
+    948,
+    1688,
+    955,
+    1691
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "391": [
+  {
+   "tache": [
+    1081,
+    2150,
+    1082,
+    2151
+   ],
+   "ton": [
+    253,
+    240,
+    233
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2151,
+    1082,
+    2152
+   ],
+   "ton": [
+    243,
+    156,
+    101
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2152,
+    1082,
+    2153
+   ],
+   "ton": [
+    242,
+    145,
+    78
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2153,
+    1081,
+    2154
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2153,
+    1082,
+    2154
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2154,
+    1081,
+    2155
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2154,
+    1082,
+    2155
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2155,
+    1081,
+    2156
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2155,
+    1082,
+    2156
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2156,
+    1081,
+    2157
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2156,
+    1082,
+    2157
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2157,
+    1081,
+    2158
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2157,
+    1082,
+    2158
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2158,
+    1081,
+    2159
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2158,
+    1082,
+    2159
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1083,
+    2158,
+    1084,
+    2159
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1080,
+    2159,
+    1081,
+    2160
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2159,
+    1082,
+    2160
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1083,
+    2159,
+    1084,
+    2160
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    1081,
+    2160,
+    1082,
+    2161
+   ],
+   "ton": [
+    243,
+    160,
+    107
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "434": [
+  {
+   "tache": [
+    637,
+    1247,
+    638,
+    1248
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    638,
+    1247,
+    639,
+    1248
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    639,
+    1247,
+    640,
+    1248
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1248,
+    638,
+    1249
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1249,
+    638,
+    1250
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1250,
+    638,
+    1251
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1251,
+    638,
+    1252
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1252,
+    638,
+    1253
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1253,
+    638,
+    1254
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1254,
+    638,
+    1255
+   ],
+   "ton": [
+    240,
+    125,
+    0
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    637,
+    1255,
+    638,
+    1256
+   ],
+   "ton": [
+    249,
+    211,
+    192
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "436": [
+  {
+   "tache": [
+    651,
+    2456,
+    652,
+    2457
+   ],
+   "ton": [
+    193,
+    207,
+    218
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2457,
+    652,
+    2458
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2458,
+    652,
+    2459
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2459,
+    652,
+    2460
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2460,
+    652,
+    2461
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2461,
+    652,
+    2462
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2462,
+    652,
+    2463
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2463,
+    652,
+    2464
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2464,
+    652,
+    2465
+   ],
+   "ton": [
+    0,
+    106,
+    148
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  },
+  {
+   "tache": [
+    651,
+    2465,
+    652,
+    2466
+   ],
+   "ton": [
+    144,
+    172,
+    192
+   ],
+   "motif": "fente blanche au raccord de deux couleurs"
+  }
+ ],
+ "448": [
+  {
+   "tache": [
+    545,
+    1850,
+    549,
+    1854
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "452": [
+  {
+   "tache": [
+    1622,
+    2121,
+    1627,
+    2126
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "480": [
+  {
+   "tache": [
+    1416,
+    2252,
+    1420,
+    2256
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "527": [
+  {
+   "tache": [
+    749,
+    1822,
+    755,
+    1826
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "535": [
+  {
+   "tache": [
+    896,
+    1366,
+    901,
+    1370
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "537": [
+  {
+   "tache": [
+    764,
+    1055,
+    767,
+    1059
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  },
+  {
+   "tache": [
+    761,
+    1057,
+    765,
+    1061
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  },
+  {
+   "tache": [
+    517,
+    1538,
+    522,
+    1543
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ],
+ "543": [
+  {
+   "tache": [
+    774,
+    940,
+    775,
+    941
+   ],
+   "ton": [
+    173,
+    173,
+    173
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    775,
+    940,
+    776,
+    941
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    776,
+    940,
+    777,
+    941
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    777,
+    940,
+    778,
+    941
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    778,
+    940,
+    779,
+    941
+   ],
+   "ton": [
+    64,
+    64,
+    64
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    779,
+    940,
+    780,
+    941
+   ],
+   "ton": [
+    231,
+    231,
+    231
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    677,
+    941,
+    678,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    678,
+    941,
+    679,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    679,
+    941,
+    681,
+    942
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    681,
+    941,
+    682,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    682,
+    941,
+    683,
+    942
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    683,
+    941,
+    684,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    684,
+    941,
+    685,
+    942
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    685,
+    941,
+    686,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    686,
+    941,
+    687,
+    942
+   ],
+   "ton": [
+    52,
+    52,
+    52
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    687,
+    941,
+    688,
+    942
+   ],
+   "ton": [
+    173,
+    173,
+    173
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    688,
+    941,
+    689,
+    942
+   ],
+   "ton": [
+    238,
+    238,
+    238
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    695,
+    941,
+    696,
+    942
+   ],
+   "ton": [
+    147,
+    147,
+    147
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    696,
+    941,
+    697,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    697,
+    941,
+    700,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    700,
+    941,
+    702,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    702,
+    941,
+    703,
+    942
+   ],
+   "ton": [
+    25,
+    25,
+    25
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    703,
+    941,
+    704,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    704,
+    941,
+    705,
+    942
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    705,
+    941,
+    706,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    706,
+    941,
+    707,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    707,
+    941,
+    708,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    708,
+    941,
+    709,
+    942
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    709,
+    941,
+    710,
+    942
+   ],
+   "ton": [
+    69,
+    69,
+    69
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    710,
+    941,
+    712,
+    942
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    712,
+    941,
+    713,
+    942
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    713,
+    941,
+    714,
+    942
+   ],
+   "ton": [
+    0,
+    0,
+    0
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    714,
+    941,
+    715,
+    942
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    715,
+    941,
+    716,
+    942
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    716,
+    941,
+    717,
+    942
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    717,
+    941,
+    722,
+    942
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    722,
+    941,
+    723,
+    942
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    723,
+    941,
+    724,
+    942
+   ],
+   "ton": [
+    99,
+    99,
+    99
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    758,
+    941,
+    759,
+    942
+   ],
+   "ton": [
+    179,
+    179,
+    179
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    759,
+    941,
+    760,
+    942
+   ],
+   "ton": [
+    170,
+    170,
+    167
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    760,
+    941,
+    761,
+    942
+   ],
+   "ton": [
+    169,
+    169,
+    166
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    761,
+    941,
+    762,
+    942
+   ],
+   "ton": [
+    168,
+    168,
+    166
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    762,
+    941,
+    763,
+    942
+   ],
+   "ton": [
+    239,
+    239,
+    239
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    774,
+    941,
+    775,
+    942
+   ],
+   "ton": [
+    168,
+    168,
+    168
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    775,
+    941,
+    776,
+    942
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    776,
+    941,
+    778,
+    942
+   ],
+   "ton": [
+    18,
+    18,
+    18
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    778,
+    941,
+    779,
+    942
+   ],
+   "ton": [
+    47,
+    47,
+    47
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    779,
+    941,
+    780,
+    942
+   ],
+   "ton": [
+    157,
+    157,
+    157
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    780,
+    941,
+    781,
+    942
+   ],
+   "ton": [
+    172,
+    172,
+    172
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    781,
+    941,
+    785,
+    942
+   ],
+   "ton": [
+    173,
+    173,
+    173
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    785,
+    941,
+    786,
+    942
+   ],
+   "ton": [
+    167,
+    167,
+    167
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    538,
+    942,
+    542,
+    943
+   ],
+   "ton": [
+    0,
+    0,
+    0
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    542,
+    942,
+    543,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    543,
+    942,
+    544,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    544,
+    942,
+    545,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    545,
+    942,
+    546,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    546,
+    942,
+    547,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    547,
+    942,
+    548,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    548,
+    942,
+    552,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    552,
+    942,
+    553,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    553,
+    942,
+    554,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    554,
+    942,
+    555,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    555,
+    942,
+    556,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    556,
+    942,
+    557,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    557,
+    942,
+    558,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    558,
+    942,
+    559,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    559,
+    942,
+    561,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    561,
+    942,
+    562,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    562,
+    942,
+    563,
+    943
+   ],
+   "ton": [
+    0,
+    0,
+    0
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    563,
+    942,
+    564,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    564,
+    942,
+    565,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    565,
+    942,
+    566,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    566,
+    942,
+    568,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    568,
+    942,
+    569,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    569,
+    942,
+    570,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    570,
+    942,
+    571,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    571,
+    942,
+    574,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    574,
+    942,
+    575,
+    943
+   ],
+   "ton": [
+    148,
+    148,
+    148
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    593,
+    942,
+    594,
+    943
+   ],
+   "ton": [
+    224,
+    224,
+    224
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    594,
+    942,
+    595,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    595,
+    942,
+    597,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    597,
+    942,
+    598,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    598,
+    942,
+    599,
+    943
+   ],
+   "ton": [
+    12,
+    12,
+    12
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    599,
+    942,
+    604,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    604,
+    942,
+    605,
+    943
+   ],
+   "ton": [
+    77,
+    77,
+    77
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    605,
+    942,
+    606,
+    943
+   ],
+   "ton": [
+    32,
+    32,
+    32
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    606,
+    942,
+    609,
+    943
+   ],
+   "ton": [
+    24,
+    24,
+    24
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    609,
+    942,
+    610,
+    943
+   ],
+   "ton": [
+    173,
+    173,
+    173
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    635,
+    942,
+    636,
+    943
+   ],
+   "ton": [
+    101,
+    101,
+    101
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    636,
+    942,
+    637,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    637,
+    942,
+    638,
+    943
+   ],
+   "ton": [
+    25,
+    25,
+    25
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    638,
+    942,
+    639,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    639,
+    942,
+    640,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    640,
+    942,
+    641,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    641,
+    942,
+    645,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    645,
+    942,
+    646,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    646,
+    942,
+    647,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    647,
+    942,
+    648,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    648,
+    942,
+    650,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    650,
+    942,
+    651,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    651,
+    942,
+    652,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    652,
+    942,
+    653,
+    943
+   ],
+   "ton": [
+    104,
+    104,
+    104
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    653,
+    942,
+    654,
+    943
+   ],
+   "ton": [
+    227,
+    227,
+    227
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    656,
+    942,
+    657,
+    943
+   ],
+   "ton": [
+    183,
+    183,
+    183
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    657,
+    942,
+    658,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    658,
+    942,
+    659,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    659,
+    942,
+    660,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    660,
+    942,
+    661,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    661,
+    942,
+    664,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    664,
+    942,
+    665,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    665,
+    942,
+    666,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    666,
+    942,
+    667,
+    943
+   ],
+   "ton": [
+    99,
+    99,
+    99
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    667,
+    942,
+    668,
+    943
+   ],
+   "ton": [
+    185,
+    185,
+    185
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    668,
+    942,
+    669,
+    943
+   ],
+   "ton": [
+    216,
+    216,
+    216
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    671,
+    942,
+    672,
+    943
+   ],
+   "ton": [
+    227,
+    227,
+    227
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    672,
+    942,
+    673,
+    943
+   ],
+   "ton": [
+    195,
+    195,
+    195
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    673,
+    942,
+    674,
+    943
+   ],
+   "ton": [
+    149,
+    149,
+    149
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    674,
+    942,
+    675,
+    943
+   ],
+   "ton": [
+    54,
+    54,
+    54
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    675,
+    942,
+    677,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    677,
+    942,
+    678,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    678,
+    942,
+    679,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    679,
+    942,
+    680,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    680,
+    942,
+    681,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    681,
+    942,
+    682,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    682,
+    942,
+    686,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    686,
+    942,
+    687,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    687,
+    942,
+    689,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    689,
+    942,
+    690,
+    943
+   ],
+   "ton": [
+    103,
+    103,
+    103
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    690,
+    942,
+    691,
+    943
+   ],
+   "ton": [
+    161,
+    161,
+    161
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    691,
+    942,
+    692,
+    943
+   ],
+   "ton": [
+    173,
+    173,
+    173
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    692,
+    942,
+    693,
+    943
+   ],
+   "ton": [
+    207,
+    207,
+    207
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    693,
+    942,
+    694,
+    943
+   ],
+   "ton": [
+    185,
+    185,
+    185
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    694,
+    942,
+    695,
+    943
+   ],
+   "ton": [
+    173,
+    173,
+    173
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    695,
+    942,
+    696,
+    943
+   ],
+   "ton": [
+    82,
+    82,
+    82
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    696,
+    942,
+    697,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    697,
+    942,
+    698,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    698,
+    942,
+    699,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    699,
+    942,
+    700,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    700,
+    942,
+    701,
+    943
+   ],
+   "ton": [
+    25,
+    25,
+    25
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    701,
+    942,
+    702,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    702,
+    942,
+    706,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    706,
+    942,
+    707,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    707,
+    942,
+    708,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    708,
+    942,
+    711,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    711,
+    942,
+    713,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    713,
+    942,
+    714,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    714,
+    942,
+    717,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    717,
+    942,
+    718,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    718,
+    942,
+    721,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    721,
+    942,
+    722,
+    943
+   ],
+   "ton": [
+    54,
+    54,
+    54
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    722,
+    942,
+    723,
+    943
+   ],
+   "ton": [
+    175,
+    175,
+    175
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    758,
+    942,
+    759,
+    943
+   ],
+   "ton": [
+    190,
+    190,
+    190
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    759,
+    942,
+    760,
+    943
+   ],
+   "ton": [
+    170,
+    170,
+    167
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    760,
+    942,
+    761,
+    943
+   ],
+   "ton": [
+    169,
+    169,
+    166
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    761,
+    942,
+    762,
+    943
+   ],
+   "ton": [
+    167,
+    167,
+    164
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    774,
+    942,
+    775,
+    943
+   ],
+   "ton": [
+    163,
+    163,
+    163
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    775,
+    942,
+    777,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    777,
+    942,
+    780,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    780,
+    942,
+    781,
+    943
+   ],
+   "ton": [
+    6,
+    6,
+    6
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    781,
+    942,
+    782,
+    943
+   ],
+   "ton": [
+    20,
+    20,
+    20
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  },
+  {
+   "tache": [
+    782,
+    942,
+    786,
+    943
+   ],
+   "ton": [
+    15,
+    15,
+    15
+   ],
+   "motif": "rayure claire dans l'export de l'editeur : encre retablie d'apres celle qui reste dans chaque pixel"
+  }
+ ],
+ "584": [
+  {
+   "tache": [
+    1920,
+    2114,
+    1925,
+    2118
+   ],
+   "motif": "poussiere d'impression a cote du numero d'un medaillon"
+  }
+ ]
+}

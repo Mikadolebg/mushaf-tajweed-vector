@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page @@PAGE@@ : avant et après</title>
+<style>
+  :root { --fond: #2b2f2e; --barre: #1f2322; --trait: #46504d; --texte: #f1f3f1; --doux: #b3bcb8; --actif: #2f7d57; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { display: flex; flex-direction: column; background: var(--fond); color: var(--texte); font: 15px/1.4 "Segoe UI", system-ui, sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; padding: 10px 14px; background: var(--barre); border-bottom: 1px solid var(--trait); }
+  .groupe { display: flex; flex-wrap: wrap; gap: 6px; }
+  button { font: inherit; color: var(--texte); background: transparent; border: 1px solid var(--trait); border-radius: 6px; padding: 6px 11px; cursor: pointer; }
+  button:hover { border-color: var(--doux); }
+  button:focus-visible, #barre:focus-visible { outline: 2px solid #8fd3b0; outline-offset: 2px; }
+  button[aria-pressed="true"] { background: var(--actif); border-color: var(--actif); }
+  #scene { position: relative; flex: 1; min-height: 0; overflow: hidden; touch-action: none; cursor: grab; }
+  #scene.glisse { cursor: grabbing; }
+  .vue { position: absolute; top: 0; bottom: 0; left: 0; right: 0; overflow: hidden; }
+  .calque { position: absolute; left: 0; top: 0; width: @@LARGEUR@@px; height: @@HAUTEUR@@px; transform-origin: 0 0; background: #fff; }
+  .calque img, .calque svg { display: block; width: 100%; height: 100%; }
+  /* rien n'est sélectionnable ni déplaçable : sinon le navigateur coupe le geste en cours */
+  body, .calque, .calque * { -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
+  .calque { pointer-events: none; }
+  .nom { position: absolute; top: 12px; z-index: 3; padding: 5px 11px; border-radius: 6px; background: rgba(20, 24, 23, .86); font-weight: 600; pointer-events: none; }
+  .nom small { display: block; font-weight: 400; color: var(--doux); }
+  #nomA { left: 12px; } #nomB { right: 12px; text-align: right; }
+  #barre { position: absolute; top: 0; bottom: 0; width: 44px; margin-left: -22px; z-index: 2; cursor: ew-resize; }
+  #barre::before { content: ""; position: absolute; left: 20px; top: 0; bottom: 0; width: 4px; background: var(--actif); }
+  #barre::after { content: "\2194"; position: absolute; left: 4px; top: 50%; width: 36px; height: 36px; margin-top: -18px; border-radius: 50%; background: var(--actif); display: grid; place-items: center; font-size: 20px; }
+  .cote #barre { display: none; }
+  .cote #vueA { right: calc(50% + 2px); clip-path: none !important; } .cote #vueB { left: calc(50% + 2px); clip-path: none !important; }
+  footer { padding: 7px 14px; background: var(--barre); border-top: 1px solid var(--trait); color: var(--doux); font-size: 13.5px; }
+  @media (max-width: 640px) { header { padding: 8px; } button { padding: 6px 9px; font-size: 14px; } .nom small { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="groupe" id="modes">
+    <button data-mode="curseur" aria-pressed="true">Curseur</button>
+    <button data-mode="cote" aria-pressed="false">Côte à côte</button>
+  </div>
+  <div class="groupe" id="zones"></div>
+  <div class="groupe">
+    <button id="moins" aria-label="Réduire">&minus;</button>
+    <button id="plus" aria-label="Agrandir">+</button>
+  </div>
+</header>
+<div id="scene">
+  <div class="vue" id="vueA"><div class="calque"><img draggable="false" alt="Page @@PAGE@@ du PDF actuel" src="@@AVANT@@"></div></div>
+  <div class="vue" id="vueB"><div class="calque">@@APRES@@</div></div>
+  <div class="nom" id="nomA">Avant<small>votre PDF actuel</small></div>
+  <div class="nom" id="nomB">Après<small>reconstruction vectorielle</small></div>
+  <div id="barre" role="slider" tabindex="0" aria-label="Limite entre avant et après" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></div>
+</div>
+<footer>Molette ou pincement pour zoomer, glisser pour se déplacer. Page @@PAGE@@.</footer>
+<script>
+const L = @@LARGEUR@@, H = @@HAUTEUR@@, ZONES = @@ZONES@@;
+const $ = s => document.querySelector(s), scene = $('#scene'), barre = $('#barre');
+let k = 1, x = 0, y = 0, coupe = 0.5, mode = 'curseur', zone = 0;
+const largeurVue = () => mode === 'cote' ? scene.clientWidth / 2 - 2 : scene.clientWidth;
+function dessiner() {
+  const w = largeurVue(), h = scene.clientHeight, m = 60;
+  x = L * k < w ? (w - L * k) / 2 : Math.min(m, Math.max(w - L * k - m, x));
+  y = H * k < h ? (h - H * k) / 2 : Math.min(m, Math.max(h - H * k - m, y));
+  for (const c of document.querySelectorAll('.calque')) c.style.transform = `translate(${x}px,${y}px) scale(${k})`;
+  const p = coupe * scene.clientWidth;
+  $('#vueA').style.clipPath = `inset(0 ${scene.clientWidth - p}px 0 0)`;
+  $('#vueB').style.clipPath = `inset(0 0 0 ${p}px)`;
+  barre.style.left = p + 'px';
+  barre.setAttribute('aria-valuenow', Math.round(coupe * 100));
+}
+function zoomer(f, cx, cy) {
+  const n = Math.min(12, Math.max(Math.min(largeurVue() / L, scene.clientHeight / H) * 0.9, k * f));
+  x = cx - (cx - x) * n / k; y = cy - (cy - y) * n / k; k = n; marquer(-1); dessiner();
+}
+function aller(i) {
+  const z = ZONES[i], w = largeurVue(), h = scene.clientHeight;
+  k = z.l ? Math.min(w / z.l, h / (z.l * 0.35)) : Math.min(w / L, h / H) * 0.97;
+  x = w / 2 - z.x * k; y = h / 2 - z.y * k; marquer(i); dessiner();
+}
+function marquer(i) { zone = i; [...$('#zones').children].forEach((b, j) => b.setAttribute('aria-pressed', i === j)); }
+ZONES.forEach((z, i) => { const b = document.createElement('button'); b.textContent = z.nom; b.onclick = () => aller(i); $('#zones').append(b); });
+$('#modes').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  mode = b.dataset.mode; document.body.classList.toggle('cote', mode === 'cote');
+  [...$('#modes').children].forEach(q => q.setAttribute('aria-pressed', q === b)); aller(Math.max(0, zone));
+};
+const local = (cx, cy) => { const r = scene.getBoundingClientRect(); let a = cx - r.left; if (mode === 'cote' && a > r.width / 2) a -= r.width / 2 + 2; return [a, cy - r.top]; };
+scene.addEventListener('wheel', e => { e.preventDefault(); zoomer(Math.exp(-e.deltaY * 0.0016), ...local(e.clientX, e.clientY)); }, { passive: false });
+$('#plus').onclick = () => zoomer(1.5, largeurVue() / 2, scene.clientHeight / 2);
+$('#moins').onclick = () => zoomer(1 / 1.5, largeurVue() / 2, scene.clientHeight / 2);
+const doigts = new Map(); let tire = false;
+addEventListener('dragstart', e => e.preventDefault());
+addEventListener('selectstart', e => e.preventDefault());
+scene.addEventListener('pointerdown', e => {
+  if (e.button) return;
+  e.preventDefault(); getSelection().removeAllRanges(); tire = e.target === barre; if (tire) barre.focus({ preventScroll: true });
+  doigts.set(e.pointerId, [e.clientX, e.clientY]); scene.setPointerCapture(e.pointerId); scene.classList.toggle('glisse', !tire); });
+scene.addEventListener('pointermove', e => {
+  const a = doigts.get(e.pointerId); if (!a) return;
+  const b = [e.clientX, e.clientY];
+  if (tire) { coupe = Math.min(1, Math.max(0, (b[0] - scene.getBoundingClientRect().left) / scene.clientWidth)); dessiner(); return; }
+  if (doigts.size === 2) {
+    const c = [...doigts].find(([i]) => i !== e.pointerId)[1], d = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]) || 1;
+    zoomer(d(b, c) / d(a, c), ...local((b[0] + c[0]) / 2, (b[1] + c[1]) / 2));
+  } else { x += b[0] - a[0]; y += b[1] - a[1]; dessiner(); }
+  doigts.set(e.pointerId, b);
+});
+for (const t of ['pointerup', 'pointercancel', 'lostpointercapture']) scene.addEventListener(t, e => { doigts.delete(e.pointerId); tire = false; scene.classList.remove('glisse'); });
+barre.addEventListener('keydown', e => { const d = { ArrowLeft: -0.02, ArrowRight: 0.02 }[e.key]; if (d) { coupe = Math.min(1, Math.max(0, coupe + d)); dessiner(); e.preventDefault(); } });
+addEventListener('resize', () => zone >= 0 ? aller(zone) : dessiner());
+aller(0);
+</script>
+</body>
+</html>

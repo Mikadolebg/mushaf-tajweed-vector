@@ -1,0 +1,572 @@
+[
+{
+"titre": "1. Al-Fatihah",
+"page": 1,
+"niveau": 0
+},
+{
+"titre": "2. Al-Baqarah",
+"page": 2,
+"niveau": 0
+},
+{
+"titre": "3. Ali 'Imran",
+"page": 50,
+"niveau": 0
+},
+{
+"titre": "4. An-Nisa",
+"page": 77,
+"niveau": 0
+},
+{
+"titre": "5. Al-Ma'idah",
+"page": 106,
+"niveau": 0
+},
+{
+"titre": "6. Al-An'am",
+"page": 128,
+"niveau": 0
+},
+{
+"titre": "7. Al-A'raf",
+"page": 151,
+"niveau": 0
+},
+{
+"titre": "8. Al-Anfal",
+"page": 177,
+"niveau": 0
+},
+{
+"titre": "9. At-Tawbah",
+"page": 187,
+"niveau": 0
+},
+{
+"titre": "10. Yunus",
+"page": 208,
+"niveau": 0
+},
+{
+"titre": "11. Hud",
+"page": 221,
+"niveau": 0
+},
+{
+"titre": "12. Yusuf",
+"page": 235,
+"niveau": 0
+},
+{
+"titre": "13. Ar-Ra'd",
+"page": 249,
+"niveau": 0
+},
+{
+"titre": "14. Ibrahim",
+"page": 255,
+"niveau": 0
+},
+{
+"titre": "15. Al-Hijr",
+"page": 262,
+"niveau": 0
+},
+{
+"titre": "16. An-Nahl",
+"page": 267,
+"niveau": 0
+},
+{
+"titre": "17. Al-Isra",
+"page": 282,
+"niveau": 0
+},
+{
+"titre": "18. Al-Kahf",
+"page": 293,
+"niveau": 0
+},
+{
+"titre": "19. Maryam",
+"page": 305,
+"niveau": 0
+},
+{
+"titre": "20. Taha",
+"page": 312,
+"niveau": 0
+},
+{
+"titre": "21. Al-Anbya",
+"page": 322,
+"niveau": 0
+},
+{
+"titre": "22. Al-Hajj",
+"page": 332,
+"niveau": 0
+},
+{
+"titre": "23. Al-Mu'minun",
+"page": 342,
+"niveau": 0
+},
+{
+"titre": "24. An-Nur",
+"page": 350,
+"niveau": 0
+},
+{
+"titre": "25. Al-Furqan",
+"page": 359,
+"niveau": 0
+},
+{
+"titre": "26. Ash-Shu'ara",
+"page": 367,
+"niveau": 0
+},
+{
+"titre": "27. An-Naml",
+"page": 377,
+"niveau": 0
+},
+{
+"titre": "28. Al-Qasas",
+"page": 385,
+"niveau": 0
+},
+{
+"titre": "29. Al-'Ankabut",
+"page": 396,
+"niveau": 0
+},
+{
+"titre": "30. Ar-Rum",
+"page": 404,
+"niveau": 0
+},
+{
+"titre": "31. Luqman",
+"page": 411,
+"niveau": 0
+},
+{
+"titre": "32. As-Sajdah",
+"page": 415,
+"niveau": 0
+},
+{
+"titre": "33. Al-Ahzab",
+"page": 418,
+"niveau": 0
+},
+{
+"titre": "34. Saba",
+"page": 428,
+"niveau": 0
+},
+{
+"titre": "35. Fatir",
+"page": 434,
+"niveau": 0
+},
+{
+"titre": "36. Ya-Sin",
+"page": 440,
+"niveau": 0
+},
+{
+"titre": "37. As-Saffat",
+"page": 446,
+"niveau": 0
+},
+{
+"titre": "38. Sad",
+"page": 453,
+"niveau": 0
+},
+{
+"titre": "39. Az-Zumar",
+"page": 458,
+"niveau": 0
+},
+{
+"titre": "40. Ghafir",
+"page": 467,
+"niveau": 0
+},
+{
+"titre": "41. Fussilat",
+"page": 477,
+"niveau": 0
+},
+{
+"titre": "42. Ash-Shuraa",
+"page": 483,
+"niveau": 0
+},
+{
+"titre": "43. Az-Zukhruf",
+"page": 489,
+"niveau": 0
+},
+{
+"titre": "44. Ad-Dukhan",
+"page": 496,
+"niveau": 0
+},
+{
+"titre": "45. Al-Jathiyah",
+"page": 499,
+"niveau": 0
+},
+{
+"titre": "46. Al-Ahqaf",
+"page": 502,
+"niveau": 0
+},
+{
+"titre": "47. Muhammad",
+"page": 507,
+"niveau": 0
+},
+{
+"titre": "48. Al-Fath",
+"page": 511,
+"niveau": 0
+},
+{
+"titre": "49. Al-Hujurat",
+"page": 515,
+"niveau": 0
+},
+{
+"titre": "50. Qaf",
+"page": 518,
+"niveau": 0
+},
+{
+"titre": "51. Adh-Dhariyat",
+"page": 520,
+"niveau": 0
+},
+{
+"titre": "52. At-Tur",
+"page": 523,
+"niveau": 0
+},
+{
+"titre": "53. An-Najm",
+"page": 526,
+"niveau": 0
+},
+{
+"titre": "54. Al-Qamar",
+"page": 528,
+"niveau": 0
+},
+{
+"titre": "55. Ar-Rahman",
+"page": 531,
+"niveau": 0
+},
+{
+"titre": "56. Al-Waqi'ah",
+"page": 534,
+"niveau": 0
+},
+{
+"titre": "57. Al-Hadid",
+"page": 537,
+"niveau": 0
+},
+{
+"titre": "58. Al-Mujadila",
+"page": 542,
+"niveau": 0
+},
+{
+"titre": "59. Al-Hashr",
+"page": 545,
+"niveau": 0
+},
+{
+"titre": "60. Al-Mumtahanah",
+"page": 549,
+"niveau": 0
+},
+{
+"titre": "61. As-Saf",
+"page": 551,
+"niveau": 0
+},
+{
+"titre": "62. Al-Jumu'ah",
+"page": 553,
+"niveau": 0
+},
+{
+"titre": "63. Al-Munafiqun",
+"page": 554,
+"niveau": 0
+},
+{
+"titre": "64. At-Taghabun",
+"page": 556,
+"niveau": 0
+},
+{
+"titre": "65. At-Talaq",
+"page": 558,
+"niveau": 0
+},
+{
+"titre": "66. At-Tahrim",
+"page": 560,
+"niveau": 0
+},
+{
+"titre": "67. Al-Mulk",
+"page": 562,
+"niveau": 0
+},
+{
+"titre": "68. Al-Qalam",
+"page": 564,
+"niveau": 0
+},
+{
+"titre": "69. Al-Haqqah",
+"page": 566,
+"niveau": 0
+},
+{
+"titre": "70. Al-Ma'arij",
+"page": 568,
+"niveau": 0
+},
+{
+"titre": "71. Nuh",
+"page": 570,
+"niveau": 0
+},
+{
+"titre": "72. Al-Jinn",
+"page": 572,
+"niveau": 0
+},
+{
+"titre": "73. Al-Muzzammil",
+"page": 574,
+"niveau": 0
+},
+{
+"titre": "74. Al-Muddaththir",
+"page": 575,
+"niveau": 0
+},
+{
+"titre": "75. Al-Qiyamah",
+"page": 577,
+"niveau": 0
+},
+{
+"titre": "76. Al-Insan",
+"page": 578,
+"niveau": 0
+},
+{
+"titre": "77. Al-Mursalat",
+"page": 580,
+"niveau": 0
+},
+{
+"titre": "78. An-Naba",
+"page": 582,
+"niveau": 0
+},
+{
+"titre": "79. An-Nazi'at",
+"page": 583,
+"niveau": 0
+},
+{
+"titre": "80. 'Abasa",
+"page": 585,
+"niveau": 0
+},
+{
+"titre": "81. At-Takwir",
+"page": 586,
+"niveau": 0
+},
+{
+"titre": "82. Al-Infitar",
+"page": 587,
+"niveau": 0
+},
+{
+"titre": "83. Al-Mutaffifin",
+"page": 587,
+"niveau": 0
+},
+{
+"titre": "84. Al-Inshiqaq",
+"page": 589,
+"niveau": 0
+},
+{
+"titre": "85. Al-Buruj",
+"page": 590,
+"niveau": 0
+},
+{
+"titre": "86. At-Tariq",
+"page": 591,
+"niveau": 0
+},
+{
+"titre": "87. Al-A'la",
+"page": 591,
+"niveau": 0
+},
+{
+"titre": "88. Al-Ghashiyah",
+"page": 592,
+"niveau": 0
+},
+{
+"titre": "89. Al-Fajr",
+"page": 593,
+"niveau": 0
+},
+{
+"titre": "90. Al-Balad",
+"page": 594,
+"niveau": 0
+},
+{
+"titre": "91. Ash-Shams",
+"page": 595,
+"niveau": 0
+},
+{
+"titre": "92. Al-Layl",
+"page": 595,
+"niveau": 0
+},
+{
+"titre": "93. Ad-Duhaa",
+"page": 596,
+"niveau": 0
+},
+{
+"titre": "94. Ash-Sharh",
+"page": 596,
+"niveau": 0
+},
+{
+"titre": "95. At-Tin",
+"page": 597,
+"niveau": 0
+},
+{
+"titre": "96. Al-'Alaq",
+"page": 597,
+"niveau": 0
+},
+{
+"titre": "97. Al-Qadr",
+"page": 598,
+"niveau": 0
+},
+{
+"titre": "98. Al-Bayyinah",
+"page": 598,
+"niveau": 0
+},
+{
+"titre": "99. Az-Zalzalah",
+"page": 599,
+"niveau": 0
+},
+{
+"titre": "100. Al-'Adiyat",
+"page": 599,
+"niveau": 0
+},
+{
+"titre": "101. Al-Qari'ah",
+"page": 600,
+"niveau": 0
+},
+{
+"titre": "102. At-Takathur",
+"page": 600,
+"niveau": 0
+},
+{
+"titre": "103. Al-'Asr",
+"page": 601,
+"niveau": 0
+},
+{
+"titre": "104. Al-Humazah",
+"page": 601,
+"niveau": 0
+},
+{
+"titre": "105. Al-Fil",
+"page": 601,
+"niveau": 0
+},
+{
+"titre": "106. Quraysh",
+"page": 602,
+"niveau": 0
+},
+{
+"titre": "107. Al-Ma'un",
+"page": 602,
+"niveau": 0
+},
+{
+"titre": "108. Al-Kawthar",
+"page": 602,
+"niveau": 0
+},
+{
+"titre": "109. Al-Kafirun",
+"page": 603,
+"niveau": 0
+},
+{
+"titre": "110. An-Nasr",
+"page": 603,
+"niveau": 0
+},
+{
+"titre": "111. Al-Masad",
+"page": 603,
+"niveau": 0
+},
+{
+"titre": "112. Al-Ikhlas",
+"page": 604,
+"niveau": 0
+},
+{
+"titre": "113. Al-Falaq",
+"page": 604,
+"niveau": 0
+},
+{
+"titre": "114. An-Nas",
+"page": 604,
+"niveau": 0
+}
+]
